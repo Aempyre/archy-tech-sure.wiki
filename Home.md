@@ -1,5 +1,7 @@
-What holds things together?  What carries the water?  
+What holds things together?  
+What carries the water?  
+
 Like the Romans knew:  A good arch, and some cement!
 
-Can you learn to build software architecture?
-Let's find out!
+Can you learn to create software architecture?  
+             Let's find out!
